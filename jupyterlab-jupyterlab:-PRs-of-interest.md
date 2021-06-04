@@ -1,1 +1,1 @@
-- Make css dependency graph of js modules: #9407
+- Make css dependency graph of js modules: jupyterlab/jupyterlab#9407
