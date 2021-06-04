@@ -1,1 +1,2 @@
-- Make css dependency graph of js modules: jupyterlab/jupyterlab#9407
+- Properly deduplicate CSS in shared modules [#9375](https://github.com/jupyterlab/jupyterlab/pull/9375)
+- Make css dependency graph of js modules: [#9407](https://github.com/jupyterlab/jupyterlab/pull/9407)
